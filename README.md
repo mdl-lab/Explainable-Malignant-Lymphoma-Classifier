@@ -134,15 +134,17 @@ python inference_and_evaluation.py --mode evaluate --result_dir instance_wise_lo
 If you use this code in your research, please cite:
 
 ```bibtex
-@article{nishiyama2025explainable,
-  title={Explainable Classifier for Malignant Lymphoma Subtyping via Cell Graph and Image Fusion},
-  author={Nishiyama, Daiki and Miyoshi, Hiroaki and Hashimoto, Noriaki and Ohshima, Koichi and Hontani, Hidekata and Takeuchi, Ichiro and Sakuma, Jun},
-  journal={arXiv preprint arXiv:2503.00925},
-  year={2025}
+@InProceedings{NisDai_Explainable_MICCAI2025,
+        author = { Nishiyama, Daiki AND Miyoshi, Hiroaki AND Hashimoto, Noriaki AND Ohshima, Koichi AND Hontani, Hidekata AND Takeuchi, Ichiro AND Sakuma, Jun},
+        title = { { Explainable Classifier for Malignant Lymphoma Subtyping via Cell Graph and Image Fusion } },
+        booktitle = {proceedings of Medical Image Computing and Computer Assisted Intervention -- MICCAI 2025},
+        year = {2025},
+        publisher = {Springer Nature Switzerland},
+        volume = {LNCS 15971},
+        month = {September},
+        page = {320 -- 330}
 }
 ```
-
-When published in MICCAI2025, it will be replaced.
 
 ## License
 
